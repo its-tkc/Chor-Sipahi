@@ -15,8 +15,8 @@ body { padding: 0; margin: 0 }
 #unity-fullscreen-button { cursor:pointer; float: right; width: 38px; height: 38px; background: url('fullscreen-button.png') no-repeat center }
 #unity-warning { position: absolute; left: 50%; top: 5%; transform: translate(-50%); background: white; padding: 10px; display: none }
 html, body {
-    margin: 0;
-    padding: 0;
+    margin: 0 !important;
+    padding: 0 !important;
     width: 100%;
     height: 100%;
     overflow: hidden;
@@ -25,15 +25,27 @@ html, body {
 
 #unity-container {
     position: fixed !important;
-    inset: 0;
-    width: 100% !important;
-    height: 100% !important;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    left: 0 !important;
+    top: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    transform: none !important;
+    margin: 0 !important;
 }
 
 #unity-canvas {
+    position: fixed !important;
+    left: 50vw !important;
+    top: 50vh !important;
+    transform: translate(-50%, -50%) !important;
+
     width: min(100vw, 56.25vh) !important;
     height: min(100vh, 177.7778vw) !important;
+
+    margin: 0 !important;
+}
+
+#unity-fullscreen-button {
+    display: none !important;
+    visibility: hidden !important;
 }
